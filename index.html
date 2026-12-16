@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLENATIVA - Sheila Gladis</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+US+Modern:wght@100..400&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="icon" href="IMAGES/simbolo-plenativa.png" type="">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <a href="#home" class="logo" aria-label="Plenativa - voltar ao início">
+                <img src="IMAGES/Logo-Plenativa-HorizontalPositivo.png" alt="Plenativa" class="logo-image" height="45">
+            </a>
+
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav id="main-nav" class="main-nav" aria-label="Menu principal">
+                <a href="#home">Início</a>
+                <a href="#services">Atendimentos</a>
+                <a href="#about">Sobre</a>
+                <a href="#gallery">Equipamentos</a>
+                <a href="#fotos">Fotos & Vídeos</a>
+                <a href="#contact" class="nav-cta">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-tag">Fisioterapia Gerontológica</span>
+                    <h1>Viva sua plenitude na ativa!</h1>
+                    <p class="hero-text">
+                        Cuidado especializado para envelhecer com autonomia, segurança e qualidade de vida.
+                    </p>
+                    <p class="hero-author">Sheila Gladis · Fisioterapeuta Gerontológica</p>
+
+                    <div class="hero-actions">
+                        <a href="https://wa.me/5511955511979" class="btn" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-whatsapp"></i> Agendar pelo WhatsApp
+                        </a>
+                        <a href="#about" class="btn btn-outline">Conhecer minha abordagem</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== As outras seções continuam aqui dentro do <main> ===== -->
+
+
+<!-- Services Section -->
+<section id="services" class="services">
+    <div class="container">
+        <div class="services-header" data-reveal>
+            <span class="services-tag">O que ofereço</span>
+            <h2>Meus Atendimentos</h2>
+            <span class="services-divider"></span>
+            <p class="services-subtitle">
+                Cuidado completo, do primeiro contato ao acompanhamento da sua evolução.
+            </p>
+        </div>
+
+        <div class="services-grid">
+            <article class="service-card" data-reveal>
+                <span class="service-number">01</span>
+                <div class="service-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+                <h3>Avaliações</h3>
+                <p>Avaliação completa e personalizada para seu tratamento.</p>
+                <a href="#fotos" class="service-btn">
+                    Ver fotos de atendimentos <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+            <article class="service-card" data-reveal>
+                <span class="service-number">02</span>
+                <div class="service-icon"><i class="fa-solid fa-house-medical"></i></div>
+                <h3>Atendimento Domiciliar e em ILPI's</h3>
+                <p>Consultas no conforto da sua casa ou instituição com toda comodidade e aparelhos necessários para seu tratamento.</p>
+            </article>
+
+            <article class="service-card" data-reveal>
+                <span class="service-number">03</span>
+                <div class="service-icon"><i class="fa-regular fa-clock"></i></div>
+                <h3>Horários</h3>
+                <p>Agendamento de segunda-feira até sexta-feira.</p>
+                <span class="service-tag"><i class="fa-regular fa-calendar-check"></i> 08h às 19h</span>
+            </article>
+
+            <article class="service-card" data-reveal>
+                <span class="service-number">04</span>
+                <div class="service-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Devolutivas</h3>
+                <p>Acompanhamento e feedback constante sobre sua evolução.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+    <!-- About Section -->
+<section id="about" class="about-section">
+    <div class="container">
+
+        <div class="about-header" data-reveal>
+            <span class="about-tag">Conheça minha trajetória</span>
+            <h2>Sobre Mim</h2>
+            <span class="about-divider"></span>
+            <p class="about-subtitle">
+                Fisioterapeuta especializada em gerontologia, com foco em qualidade de vida e bem-estar na terceira idade.
+            </p>
+        </div>
+
+        <!-- Foto e Formação -->
+        <div class="about-row">
+            <div class="about-photo" data-reveal>
+                <div class="photo-frame">
+                    <img src="IMAGES/EnsaioSheila-(22).jpg" alt="Sheila Gladis - Fisioterapeuta Gerontológica" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Sheila Gladis</h3>
+                        <p>Fisioterapeuta Gerontológica</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="formation-card" data-reveal>
+                <h3><i class="fa-solid fa-graduation-cap"></i> Minha Formação</h3>
+
+                <div class="formation-timeline">
+                    <div class="formation-item">
+                        <div class="formation-degree">Bacharel em Fisioterapia</div>
+                        <div class="formation-institution"><i class="fa-solid fa-building-columns"></i> Uninove</div>
+                    </div>
+                    <div class="formation-item">
+                        <div class="formation-degree">Especializada em Gerontologia</div>
+                        <div class="formation-institution"><i class="fa-solid fa-building-columns"></i> Albert Einstein</div>
+                    </div>
+                    <div class="formation-item">
+                        <div class="formation-degree">Aperfeiçoamento em Disfunções Neurológicas</div>
+                        <div class="formation-institution"><i class="fa-solid fa-building-columns"></i> AACD</div>
+                    </div>
+                    <div class="formation-item">
+                        <div class="formation-degree">Pós-graduada em Saúde Pública</div>
+                        <div class="formation-institution"><i class="fa-solid fa-building-columns"></i> Anhanguera</div>
+                    </div>
+                    <div class="formation-item">
+                        <div class="formation-degree">Pós-graduada em Transtornos Neurocognitivos</div>
+                        <div class="formation-institution"><i class="fa-solid fa-building-columns"></i> Faveni</div>
+                    </div>
+                    <div class="formation-item">
+                        <div class="formation-degree">Pós-graduada em Dor Crônica</div>
+                        <div class="formation-institution"><i class="fa-solid fa-building-columns"></i> Faculdade Vanguarda</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Faixa de números -->
+        <div class="about-stats" data-reveal>
+            <div class="stat">
+                <span class="stat-number" data-count="6">6</span>
+                <span class="stat-label">Formações acadêmicas</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-count="3">3</span>
+                <span class="stat-label">Áreas de atuação</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-count="12">12</span>
+                <span class="stat-label">Focos de cuidado</span>
+            </div>
+        </div>
+
+        <!-- Especializações -->
+        <div class="specializations-section">
+            <div class="about-subhead" data-reveal>
+                <span class="about-tag">Onde posso te ajudar</span>
+                <h3>Minhas Especializações</h3>
+            </div>
+
+            <div class="specializations-grid">
+                <article class="specialization-card" data-reveal>
+                    <div class="spec-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h4>Gerontologia</h4>
+                    <p class="spec-description">Especialização no Albert Einstein focada no envelhecimento saudável, prevenção de quedas e manutenção da funcionalidade do idoso.</p>
+                    <ul class="spec-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Envelhecimento saudável</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Prevenção de quedas</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Manutenção da autonomia</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Saúde do idoso</li>
+                    </ul>
+                </article>
+
+                <article class="specialization-card" data-reveal>
+                    <div class="spec-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h4>Neurologia</h4>
+                    <p class="spec-description">Aperfeiçoamento na AACD com foco em reabilitação neurológica para AVC, Parkinson, Alzheimer e outras condições.</p>
+                    <ul class="spec-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Reabilitação pós-AVC</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Doença de Parkinson</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Demências</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Distúrbios do equilíbrio</li>
+                    </ul>
+                </article>
+
+                <article class="specialization-card" data-reveal>
+                    <div class="spec-icon"><i class="fa-solid fa-bone"></i></div>
+                    <h4>Ortopedia Geriátrica</h4>
+                    <p class="spec-description">Atendimento especializado para condições musculoesqueléticas comuns no envelhecimento e pós-cirurgias ortopédicas.</p>
+                    <ul class="spec-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Osteoartrose</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Osteoporose</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Artrites</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Pós-cirurgias ortopédicas</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+
+        <!-- Missão -->
+        <div class="mission-section" data-reveal>
+            <i class="fa-solid fa-quote-left mission-quote-icon"></i>
+            <span class="about-tag mission-tag"><i class="fa-solid fa-heart"></i> Minha Missão</span>
+            <blockquote class="mission-text">
+                Escolhi a fisioterapia porque sempre tive o desejo de cuidar das pessoas e ajudá-las a recuperar sua qualidade de vida. A profissão me encanta por unir ciência, empatia e movimento. Meu objetivo como fisioterapeuta é promover autonomia, aliviar dores e contribuir para o bem-estar físico e emocional dos pacientes, atuando com dedicação e constante aprendizado.
+            </blockquote>
+            <p class="signature">Sheila Gladis</p>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Equipamentos Section -->
+<section id="gallery" class="equipment">
+    <div class="container">
+        <div class="equip-header" data-reveal>
+            <span class="equip-tag">Tecnologia a favor do cuidado</span>
+            <h2>Equipamentos</h2>
+            <span class="equip-divider"></span>
+            <p class="equip-subtitle">
+                Conheça os equipamentos exclusivos usados em meus atendimentos.
+            </p>
+        </div>
+    </div>
+
+    <div class="equip-marquee" id="equip-marquee" aria-label="Equipamentos utilizados nos atendimentos">
+        <div class="equip-track">
+            <figure class="equip-card">
+                <img src="IMAGES/ultrassom.jpeg" alt="Ultrassom Terapêutico">
+                <figcaption><h3>Ultrassom Terapêutico</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/espelho.jpeg" alt="Caixa de Espelho">
+                 <figcaption><h3>Caixa de Espelho</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/laser.jpeg" alt="Laser Terapêutico">
+                <figcaption><h3>Laser Terapêutico</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/capacete.jpeg" alt="Capacete Terapêutico">
+                <figcaption><h3>Capacete Fotobiomodulação Transcraniana</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/luvas.jpeg" alt="Luva Robótica Reabilitadora">
+                <figcaption><h3>Luva Robótica Reabilitadora</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/legpress.jpeg" alt="Leg Press Portátil">
+                <figcaption><h3>Leg Press Portátil</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/bicileta.jpeg" alt="Bicicleta Portátil">
+                <figcaption><h3>Bicicleta Portátil</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/luzled.jpeg" alt="Luz LED Terapêutica">
+                <figcaption><h3>Luz LED Fotobiomodulação</h3></figcaption>
+            </figure>
+
+            <figure class="equip-card">
+                <img src="IMAGES/bolapilates.jpeg" alt="Bola de Pilates">
+                <figcaption><h3>Bola de Pilates</h3></figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+    <!-- Fotos & Vídeos Section -->
+<section id="fotos" class="media">
+    <div class="container">
+
+        <div class="media-header" data-reveal>
+            <span class="media-tag">Bastidores do cuidado</span>
+            <h2>Fotos &amp; Vídeos</h2>
+            <span class="media-divider"></span>
+            <p class="media-subtitle">
+                Momentos reais dos atendimentos, feitos com carinho e dedicação.
+            </p>
+        </div>
+
+        <!-- ===== BLOCO DE FOTOS ===== -->
+        <div class="media-block" id="galeria-fotos">
+            <div class="media-subhead" data-reveal>
+                <i class="fa-regular fa-image"></i>
+                <h3>Fotos</h3>
+            </div>
+
+            <div class="media-grid" data-reveal>
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente1.jpeg" data-caption="Paciente 1">
+                    <img src="IMAGES/paciente1.jpeg" alt="Paciente 1">
+                    <span class="media-caption">Paciente 1</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente2.jpeg" data-caption="Paciente 2">
+                    <img src="IMAGES/paciente2.jpeg" alt="Paciente 2">
+                    <span class="media-caption">Paciente 2</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente3.jpeg" data-caption="Paciente 3">
+                    <img src="IMAGES/paciente3.jpeg" alt="Paciente 3">
+                    <span class="media-caption">Paciente 3</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente4.jpeg" data-caption="Paciente 4">
+                    <img src="IMAGES/paciente4.jpeg" alt="Paciente 4">
+                    <span class="media-caption">Paciente 4</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente5.jpeg" data-caption="Paciente 5">
+                    <img src="IMAGES/paciente5.jpeg" alt="Paciente 5">
+                    <span class="media-caption">Paciente 5</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente6.jpeg" data-caption="Paciente 6">
+                    <img src="IMAGES/paciente6.jpeg" alt="Paciente 6">
+                    <span class="media-caption">Paciente 6</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente7.jpeg" data-caption="Paciente 7">
+                    <img src="IMAGES/paciente7.jpeg" alt="Paciente 7">
+                    <span class="media-caption">Paciente 7</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="foto" data-src="IMAGES/paciente8.jpeg" data-caption="Paciente 8">
+                    <img src="IMAGES/paciente8.jpeg" alt="Paciente 8">
+                    <span class="media-caption">Paciente 8</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- ===== BLOCO DE VÍDEOS ===== -->
+        <div class="media-block media-block-videos" id="videos">
+            <div class="media-subhead" data-reveal>
+                <i class="fa-solid fa-video"></i>
+                <h3>Vídeos</h3>
+            </div>
+
+            <div class="media-grid media-grid-videos" data-reveal>
+                <button type="button" class="media-card" data-type="video" data-src="vid/video1.mp4" data-caption="Vídeo 1">
+                    <video src="vid/video1.mp4#t=0.5" preload="metadata" muted playsinline></video>
+                    <span class="media-play"><i class="fa-solid fa-play"></i></span>
+                    <span class="media-caption">Vídeo 1</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="video" data-src="vid/video2.mp4" data-caption="Vídeo 2">
+                    <video src="vid/video2.mp4#t=0.5" preload="metadata" muted playsinline></video>
+                    <span class="media-play"><i class="fa-solid fa-play"></i></span>
+                    <span class="media-caption">Vídeo 2</span>
+                </button>
+
+                <button type="button" class="media-card" data-type="video" data-src="vid/video3.mp4" data-caption="Vídeo 3">
+                    <video src="vid/video3.mp4#t=0.5" preload="metadata" muted playsinline></video>
+                    <span class="media-play"><i class="fa-solid fa-play"></i></span>
+                    <span class="media-caption">Vídeo 3</span>
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3><i class="fas fa-envelope"></i> Email</h3>
+                    <p>Fisiosheilagladis@Gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3><i class="fas fa-phone"></i> Telefone</h3>
+                    <p>55+ (11) 95551-1979</p>
+                </div>
+                <div class="contact-item">
+                    <h3><i class="fab fa-instagram"></i> Instagram</h3>
+                    <a href="https://www.instagram.com/fisiosheilagladis?igsh=MXdyZzV3M2o3YTJjbQ==" target="_blank" class="instagram-link">@Fisiosheilagladis</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Plenativa - Sheila Gladis. Todos os direitos reservados.</p>
+                <a href="#home" class="back-to-top">
+                    <i class="fas fa-arrow-up"></i> Voltar ao Início
+                </a>
+            </div>
+        </div>
+    </footer>
+        <script src="script.js" defer></script>
+</body>
+</html>
